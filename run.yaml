@@ -29,7 +29,7 @@ benches:
     num_jobs: 4
 
   microbench:
-    # benches: this,that,theother
+    num_jobs: 1
 
   ibd_from_network:
     end_height: 522_000
